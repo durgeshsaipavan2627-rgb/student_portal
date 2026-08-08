@@ -1,1 +1,1 @@
-# student_portal
+# Student Management Portal
